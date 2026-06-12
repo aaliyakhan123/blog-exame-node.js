@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Articles</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<%- include('navbar') %>
+
+<h1>All Articles</h1>
+
+<% articles.forEach(article => { %>
+
+    <div>
+
+        <h3>
+            <%= article.title %>
+        </h3>
+
+        <p>
+            <%= article.content %>
+        </p>
+
+        <p>
+            Author :
+            <%= article.author.username %>
+        </p>
+
+        <hr>
+
+    </div>
+
+<% }) %>
+
+</body>
+</html>
